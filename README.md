@@ -1,4 +1,4 @@
-# Shoe Rack — 48″ H × 30″ W × 15″ D
+# Shoe Rack — 48″ H × 30″ W × 16″ D
 
 Custom shoe rack: 7 levels, 2 doors, on 3″ legs — 18 mm BWP plywood with sunmica.
 
